@@ -1,6 +1,6 @@
 [README annn.md](https://github.com/user-attachments/files/30722655/README.annn.md)
 # Adaptive Policy Network for NQ Futures — a Strategy the Network Designs Itself
-
+Data: 5-min CME Micro NQ OHLC bars
 A GRU-based neural network that trades CME Micro Nasdaq (NQ) futures on 5-minute
 bars. It does not predict price and defer to a hand-written rule — it is trained
 end-to-end, via gradient descent on its own **differentiable Sharpe ratio, net of
